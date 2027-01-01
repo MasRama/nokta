@@ -24,9 +24,9 @@ anyhow = "1.0.104"
 futures-util = "0.3.34"
 hex = "0.4.3"
 image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp"] }
-jiff = "0.2.38"
+jiff = "1.1.1"
 md-5 = "0.11.0"
-notify = "8.2.1"
+notify = "9.0.1"
 reqwest = { version = "0.13", default-features = false, features = ["json", "query", "rustls-no-provider", "stream"] }
 rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
 serde = { version = "1.0.229", features = ["derive"] }
@@ -54,8 +54,8 @@ rustix = { version = "1.1.6", features = ["time"] }
 # the user's SID names `nokta`'s pipe to the app.
 [target.'cfg(windows)'.dependencies]
 # The WinRT collections (IIterable, IMapView), which `windows` does not re-export.
-windows-collections = "0.3"
-windows = { version = "0.62", features = [
+windows-collections = "0.101"
+windows = { version = "0.101", features = [
     "ApplicationModel",
     "Devices_Bluetooth",
     "Devices_Enumeration",
@@ -82,7 +82,7 @@ windows = { version = "0.62", features = [
 ] }
 
 [dev-dependencies]
-quick-xml = "0.42.0"
+quick-xml = "0.43.0"
 tempfile = "3.27.0"
 tokio = { version = "1.54.1", features = ["test-util"] }
 wiremock = "0.6.5"
